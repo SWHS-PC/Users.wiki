@@ -1,11 +1,19 @@
 # Getting Started
 
-## Install Tools
+## Install tools
 
 Download and install [Visual Studio Community](https://www.visualstudio.com/vs/community/),
 which is the free version of Microsoft's integrated software development environment.
 
-## Create a GitHub Account and Join SWHS-PC
+Visual Studio has lots of optional parts, depending on what kind of programming you want
+to do. We will probably do some C# programming as a group, so install the C# language.
+You can select other things that interest you, if anything, or you can always add other
+components later.
+
+Installing Visual Studio Community also installs the GIT tools, which we'll be using
+to manage and share code.
+
+## Create a GitHub account and join SWHS-PC
 
 You will need to create an account on github.com and join the SWHS-PC organization
 to contribute code.
@@ -17,7 +25,7 @@ organization.
 Once you've received and accepted the invitation, you can move on to the next step,
 which is to clone the repository.
 
-## Clone the Repository
+## Clone the repository
 
 Cloning a repository makes a copy of it on your computer, so you can make changes
 locally. Later, we'll see how to move code changes up and down between the server
@@ -56,12 +64,82 @@ the URL with the one you copied from github):
 That's it! You've cloned the repo, and there should now be a Users folder under
 the current (SWHS-PC) folder.
 
-## Create a Topic Branch
+## Create a topic branch
 
-## Create a "Hello World" Program
+The next few sections will walk you through creating a simple "Hello World" program
+and getting your new code integrated into the master branch on GitHub. The first
+step for any change you want to make is to create a *branch* in GIT.
 
-## Add, Commit, and Push your Changes
+In the instructions below, *YourName* stands for some name unique to you. As a
+convention, we can use first name and last initial -- for example, BobJ if your
+name is Bob Jones. When you create a branch, you will include *YourName* as part
+of the branch name to ensure that we all use different names. Later, you will
+create a subdirectory named *YourName* to hold your code.
 
-## Create a Pull Request
+To create a topic branch, open a PowerShell window, and type the following
+commands:
+
+    cd g:\GitHub\SWHS-PC\Users
+    git checkout -b YourName/Make-Hello-World
+
+While we're at it, let's also create a directory for your code:
+
+    md YourName
+    cd .\YourName
+
+Now let's create your first program!
+
+## Create a "Hello World" program
+
+In PowerShell (or File Explorer), create a "HelloWorld" directory
+under your user directory. For example,
+
+    cd g:\GitHub\SWHS-PC\Users\YourName
+    md HelloWorld
+
+Open Visual Studio and choose File -> New -> Project...
+
+A big, complicated dialog box appears. Fill it in as follows:
+ * In the tree view at left, choose "Visual C#" / ".NET Core".
+ * Select "Console App (.NET Core)" in the right-hand pane.
+ * In the Name box, type "HelloWorld".
+ * In the Location box, type the path of the HelloWorld folder you just created, or click Browse to browse to it. It should be something like "G:\GitHub\SWHS-PC\Users\YourName\HelloWorld\".
+ * Make sure the "Create new Git repository" box is **not** checked.
+
+Once you've filled everything in, click OK to create the project.
+
+To build the project, press CTRL+SHIFT+B.
+
+To step through the code line-by-line, press F10.
+
+## Add and commit your changes
+
+The code for your new program now exists in your local working directory, but
+has not been added to the GIT branch. Switch back to the PowerShell window and
+type the following commands:
+
+    git add --all
+    git status
+    git commit --message "Create Hello World program."
+
+The "add" command gets your changes ready to commit. The "status" command just
+tells you what you're about to commit. And the "commit" command actually adds
+all of the changes to the current branch (i.e., the topic branch you created
+earlier).
+
+Alternatively, you can commit your changes directly from within Visual Studio.
+Click the Team Explorer tab and then click Changes.
+
+## Push your changes
+
+Commit changes adds them to the current branch in your local repository. To get
+them up on the GitHub server, you need to "push" your changes. Type the following
+command in PowerShell:
+
+    git push
+
+
+
+## Create a pull request
 
 
