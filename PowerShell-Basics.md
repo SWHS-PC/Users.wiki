@@ -11,7 +11,7 @@ PowerShell](https://github.com/powershell/powershell) on the Mac or Linux.)
 
 In this page:
 * Starting PowerShell
-* Working with directory paths
+* Working with file and directory paths
 * Changing directories (cd)
 * Listing files (ls)
 * Other common commands
@@ -36,7 +36,33 @@ A window will open with a copyright notice followed by a prompt that looks somet
 
 The prompt is followed by a linking cursor where you can type commands. 
 
-# Working with directory paths
+# Working with file and directory paths
+
+Files on your computer are organized into folders (also called directories), which in turn are
+organized into a hierarchy of folders and subfolders. A *directory path* is simply a series of
+steps that describe a path from one place to another in the folder hierarchy.
+
+For example, consider the path **C:\Users\YourName**. Read from left to right, this means:
+1. **C:\\** means start a the top level (or root) of the C drive.
+2. **Users** means go from there to the "Users" folder.
+3. **YourName** means go from there to the "YourName" folder.
+
+A file path is exactly the same as a directory path, except that the step in the path happens
+to be the name of a file instead of a folder.
+
+The above example is an *absolute path* because it starts at the top level of the hierarchy
+(i.e., a drive or volume), but it is often more convenient to use relative paths. A *relative path*
+gives directions from some starting point (usually the current directory). Relative paths take
+advantage of two special names:
+ * "." means the current location
+ * ".." means the parent of the current location (i.e., up one level)
+
+Following are some examples of relative paths and their meanings, assuming the current
+directory is C:\Users\YourName.
+ * ".\Documents" takes you to C:\Users\YourName\Documents.
+ * ".\Documents\GitHub" takes you to C:\Users\YourName\Documents\GitHub.
+ * "..\Bob" takes you up one level to C:\Users and then down to C:\Users\Bob.
+ * ".\Readme.txt" refers to the Readme.txt file in the current directory.
 
 # Changing directories
 
