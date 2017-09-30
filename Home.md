@@ -7,6 +7,6 @@ Hosting on GitHub means:
 * All of your changes are tracked, so you can always get back to a past version.
 * We can review and give feedback on changes, which is a great learning tool.
 
-See [Getting Started](Getting-Started.md) for information about installing
+See [Getting Started](Getting-Started) for information about installing
 tools, cloning the repository, and creating your first program.
 
