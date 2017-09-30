@@ -20,37 +20,33 @@ which is to clone the repository.
 ## Clone the Repository
 
 Cloning a repository makes a copy of it on your computer, so you can make changes
-locally.
+locally. Later, we'll see how to move code changes up and down between the server
+and your local repository.
 
-First, create a folder on your computer for your cloned repositories. This could be
-anywhere, but for the sake of these instructions, let's assume you create a GitHub
-folder under your Documents folder and a SWHS-PC folder under that. Thus, the full
-path will be something like:
+In this section, you will be entering commands using the PowerShell command line
+interface. As background, you may want to read [PowerShell Basics](PowerShell-Basics).
 
-    C:\Users\YourName\Documents\GitHub\SWHS-PC
+The local repository can go anywhere on your computer, but since we may be using
+shared computers, I'll assume we're putting it on a USB thumb drive. For simplicity,
+I'll assume the thumb drive is mapped to drive letter G. (You can actually set the
+drive letter for the thumb drive instead of using the default. Open the Start menu,
+type "diskman", and press ENTER to open the Disk Management tool. Then you can
+right-click on the thumb drive and choose "Change drive letters and paths...".)
 
-Cloning the Users repository will create a Users folder under SWHS-PC.
+With your thumb drive mapped to drive G, open PowerShell and type the following commands:
 
-Open a PowerShell window (or command prompt). The quickest way to do this is to
-right-click the Start menu and choose "Windows PowerShell" from the popup menu.
+    cd g:\
+    md GitHub
+    cd .\GitHub
+    md SWHS-PC
+    cd .\SWHS-PC
 
-At the PowerShell prompt, change to the directory you created earlier by typing
-the following command and pressing ENTER:
-
-    cd .\Documents\GitHub\SWHS-PC
-
-Note: You can specify either an absolute path or a relative path with the cd command. 
-The above example uses a relative path in which the "." stands for whatever the 
-current directory is. If the current directory is **C:\Users\YourName** then the above 
-command changes to **C:\Users\YourName\Documents\GitHub\SWHS-PC**. You can also use ".." 
-to represent the parent of a directory. For example, the command **cd ..** means go 
-up one level.
+The current directory shown by the PowerShell prompt should now be G:\GitHub\SWHS-PC.
 
 Without closing PowerShell, open a web browser, log in to github, and navigate 
-to the [page for this repository](https://github.com/SWHS-PC/Users).
-
-Click the green "Clone or download button" and copy the URL from the box that
-pops up. It should look something like https://github.com/SWHS-PC/Users.git.
+to the [page for this repository](https://github.com/SWHS-PC/Users). Click the green 
+"Clone or download button" and copy the URL from the box that pops up. It should look 
+something like https://github.com/SWHS-PC/Users.git.
 
 Switch back to the PowerShell window and enter the following command (replacing
 the URL with the one you copied from github):
