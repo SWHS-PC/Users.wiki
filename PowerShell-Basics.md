@@ -64,9 +64,31 @@ directory is C:\Users\YourName.
  * "..\Bob" takes you up one level to C:\Users and then down to C:\Users\Bob.
  * ".\Readme.txt" refers to the Readme.txt file in the current directory.
 
-# Changing directories
+# Changing directories (cd)
+
+At any given time, the PowerShell prompt specifies the current directory. When you first
+start PowerShell, the current directory is your *user profile* directory, which contains
+folders associated with your account on the computer. For example, your "Documents" and
+"Pictures" folders are subdirectories of your user profile directory.
+
+Starting from your user profile directory, you can move to the Documents subfolder by
+typing "cd .\Documents" end pressing ENTER. From the Documents subfolder, you can go
+to the profile root again (i.e., up one level) by typing "cd .." and pressing ENTER.
+Each type you enter a comment, you get a new PowerShell prompt showing the current
+directory, as shown below:
+
+    PS C:\Users\YourName> cd .\Documents\
+    PS C:\Users\YourName\Documents> cd ..
+    PS C:\Users\YourName>
+
+PowerShell supports auto-completion as a convenience. Instead of typing "cd .\Documents"
+you can just type "cd doc" and press TAB. The "doc" is automatically expanded to ".\Documents."
+If there are more than one folder starting with "doc" then you may have to press TAB more
+than once to cycle through the matching folders until you get the one you want.
 
 # Listing files (ls)
+
+
 
 # Other common commands
 
