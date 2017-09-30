@@ -5,13 +5,13 @@
 Download and install [Visual Studio Community](https://www.visualstudio.com/vs/community/),
 which is the free version of Microsoft's integrated software development environment.
 
-## Join GitHub and the SWHS-PC
+## Create a GitHub Account and Join SWHS-PC
 
 You will need to create an account on github.com and join the SWHS-PC organization
 to contribute code.
 
 Once you've created a github account, send your github user name to one of the SWHS-PC
-"owners" (Nick or Mr. Green) and we will invite you to become a member of the SWHS-PC
+administrators (Nick or Mr. Green) and we will invite you to become a member of the SWHS-PC
 organization.
 
 Once you've received and accepted the invitation, you can move on to the next step,
