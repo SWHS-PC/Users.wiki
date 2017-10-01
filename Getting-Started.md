@@ -138,6 +138,20 @@ command in PowerShell:
 
     git push
 
+The first time you type this command for a given branch, you will see an error
+message like this:
+
+    fatal: The current branch YourName/Make-user-dir has no upstream branch.
+    To push the current branch and set the remote as upstream, use
+
+        git push --set-upstream origin YourName/Make-user-dir
+
+All this scary-sounding message is saying is that you have to tell GIT where to
+push your changes to. And, helpfully, the error message tells you exactly the
+command you need to use. Just copy and past the command line from the error
+message and press ENTER.
+
+
 
 
 ## Create a pull request
