@@ -35,35 +35,29 @@ and your local repository.
 In this section, you will be entering commands using the PowerShell command line
 interface. As background, you may want to read [PowerShell Basics](PowerShell-Basics).
 
-The local repository can go anywhere on your computer, but since we may be using
-shared computers, I'll assume we're putting it on a USB thumb drive. For simplicity,
-I'll assume the thumb drive is mapped to drive letter G. (You can actually set the
-drive letter for the thumb drive instead of using the default. Open the Start menu,
-type "diskman", and press ENTER to open the Disk Management tool. Then you can
-right-click on the thumb drive and choose "Change drive letters and paths...".)
+The local repository can be anywhere on your computer, but for simplicity,
+these instructions assume you'll create repositories in C:\GitHub\SWHS-PC.
+If you're using a shared computer, you may want to put your repositories on
+a USB thumb drive, in which case the drive litter would be something else.
 
-With your thumb drive mapped to drive G, open PowerShell and type the following commands:
+To create the above directory in PowerShell, you would type the following
+commands:
 
-    cd g:\
+    cd c:\
     md GitHub
     cd .\GitHub
     md SWHS-PC
     cd .\SWHS-PC
 
-The current directory shown by the PowerShell prompt should now be G:\GitHub\SWHS-PC.
+(You can save yourself some typing by taking advantage of auto-complete. 
+For example, instead of typing "cd .\GitHub", just type "cd g" and press TAB.)
 
-Without closing PowerShell, open a web browser, log in to github, and navigate 
-to the [page for this repository](https://github.com/SWHS-PC/Users). Click the green 
-"Clone or download button" and copy the URL from the box that pops up. It should look 
-something like https://github.com/SWHS-PC/Users.git.
-
-Switch back to the PowerShell window and enter the following command (replacing
-the URL with the one you copied from github):
+With C:\GitHub\SWHS-PC as the current directory, type the following command
+to clone the repository:
 
     git clone https://github.com/SWHS-PC/Users.git
 
-That's it! You've cloned the repo, and there should now be a Users folder under
-the current (SWHS-PC) folder.
+There should now be a Users folder under the current folder.  
 
 
 ## Create a topic branch
@@ -81,7 +75,7 @@ create a subdirectory named *YourName* to hold your code.
 To create a topic branch, open a PowerShell window, and type the following
 commands:
 
-    cd g:\GitHub\SWHS-PC\Users
+    cd c:\GitHub\SWHS-PC\Users
     git checkout -b YourName/Make-Hello-World
 
 While we're at it, let's also create a directory for your code:
@@ -97,7 +91,7 @@ Now let's create your first program!
 In PowerShell (or File Explorer), create a "HelloWorld" directory
 under your user directory. For example,
 
-    cd g:\GitHub\SWHS-PC\Users\YourName
+    cd c:\GitHub\SWHS-PC\Users\YourName
     md HelloWorld
 
 Open Visual Studio and choose File / New / Project...
@@ -106,7 +100,7 @@ A big, complicated dialog box appears. Fill it in as follows:
  * In the tree view at left, choose "Visual C#" / ".NET Core".
  * Select "Console App (.NET Core)" in the right-hand pane.
  * In the Name box, type "HelloWorld".
- * In the Location box, type the path of the HelloWorld folder you just created, or click Browse to browse to it. It should be something like "G:\GitHub\SWHS-PC\Users\YourName\HelloWorld\".
+ * In the Location box, type the path of the HelloWorld folder you just created, or click Browse to browse to it. It should be something like "C:\GitHub\SWHS-PC\Users\YourName\HelloWorld\".
  * Make sure the "Create new Git repository" box is **not** checked.
 
 Once you've filled everything in, click OK to create the project.
@@ -126,7 +120,7 @@ The -r switch means "recurse", and this command lists all files with the ".dll" 
 the current directory and all subdirectories. There will be a HelloWorld.dll file in the
 following directory:
 
-    G:\GitHub\SWHS-PC\Users\YourName\HelloWorld\HelloWorld\bin\Debug\netcoreapp1.1
+    C:\GitHub\SWHS-PC\Users\YourName\HelloWorld\HelloWorld\bin\Debug\netcoreapp1.1
 
 Double-click the directory path to select it, press CTRL+C to copy it the clipboard, then type
 **cd** followed by a space and paste the path by pressing CTRL+V. This will change the current
@@ -221,7 +215,7 @@ do this, as it is no longer needed.
 Finally, let's update your local repository. Open a PowerShell window and type the
 following commands:
 
-    cd g:\GitHub\SWHS-PC\Users
+    cd c:\GitHub\SWHS-PC\Users
     git checkout master
     git pull
 
