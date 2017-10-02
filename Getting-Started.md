@@ -108,9 +108,30 @@ A big, complicated dialog box appears. Fill it in as follows:
 
 Once you've filled everything in, click OK to create the project.
 
-To build the project, press CTRL+SHIFT+B.
+Press CTRL+SHIFT+B to build your program. This converts the source code to a runnable program.
+In this case, it will create a file named HelloWorld.dll, as well as a bunch of other files
+produced during the build process.
 
-To step through the code line-by-line, press F10.
+You can step through your program line-by-line by pressing press F10.
+
+You can also run your program from the PowerShell prompt. Switch back to your PowerShell window
+and enter the following command:
+
+    ls -r *.dll
+
+The -r switch means "recurse", and this command lists all files with the ".dll" extension in
+the current directory and all subdirectories. There will be a HelloWorld.dll file in the
+following directory:
+
+    G:\GitHub\SWHS-PC\Users\YourName\HelloWorld\HelloWorld\bin\Debug\netcoreapp1.1
+
+Double-click the directory path to select it, press CTRL+C to copy it the clipboard, then type
+**cd** followed by a space and paste the path by pressing CTRL+V. This will change the current
+directory to the directory that contains HelloWorld.dll. To run your program, type:
+
+  dotnet HelloWorld.dll
+
+You've now created a working program. Read on to add your code to the GIT repository.
 
 ## Add and commit your changes
 
@@ -122,10 +143,17 @@ type the following commands:
     git status
     git commit --message "Create Hello World program."
 
-The "add" command gets your changes ready to commit. The "status" command just
-tells you what you're about to commit. And the "commit" command actually adds
-all of the changes to the current branch (i.e., the topic branch you created
-earlier).
+The "add" command tells GIT what files you want to commit changes to. The --all
+switch means it adds all the files you've changed.
+
+The "status" command tells you what files you've added, as well as any other
+changes you may have made but not added. You may notice that the source code
+files were added, but not HelloWorld.dll or other output that were created
+when you build the project. That's good. We only want to add source files to
+the repository, not the generated output files.
+
+The "commit" command actually adds your changes to the current branch in
+your local repository.
 
 Alternatively, you can commit your changes directly from within Visual Studio.
 Click the Team Explorer tab and then click Changes.
