@@ -203,8 +203,38 @@ Change the name of your pull request if desired, add a comment if it's not self-
 add reviewers, and click the green "Create pull request" button.
 
 There's an opportunity now for reviewers to comment on or request changes to your pull
-request. If no changes are needed, reviewers will approve the request and you can then
-merge the changes into the main branch. In the Conversation tab, there is a green button
-with a drop-down arrow that includes three options: "Create a merge commit", "Squash and merge",
-and "Rebase and merge." Choose the "Squash and merge" option.
+request. If changes are requested, you can make the changes in your local repository,
+commit them, and push them as described earlier. The pull request will be automatically
+updated with any changes you push to your topic branch.
 
+
+# Completing the pull request
+
+Once reviewers have approved your pull request, you can merge the changes into the main
+branch. In the pull request's Conversation tab, there is a green button with a drop-down 
+arrow that includes three options: "Create a merge commit", "Squash and merge", and 
+"Rebase and merge." Choose the "Squash and merge" option.
+
+When the merge is complete, you will be prompted to delete the topic branch. You should
+do this, as it is no longer needed.
+
+Finally, let's update your local repository. Open a PowerShell window and type the
+following commands:
+
+    cd g:\GitHub\SWHS-PC\Users
+    git checkout master
+    git pull
+
+This switches your repository back from your topic branch back to the master branch, and then
+"pulls" changes to the master branch from the remote repository. This includes the changes you
+just merged, as well as any changes made by others.
+
+You can now also delete the topic branch from your local repository, as it's no longer needed.
+Type the following commands:
+
+    git branch
+    git branch -d YourTopicBranchName
+
+The first command just lists all the branches in your local repository, and tells you what
+branch is currently checked out. The second command deletes the branch you specify. You can
+copy and paste the branch name from the output of the first command.
