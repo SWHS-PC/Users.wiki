@@ -6,12 +6,12 @@ Download and install [Visual Studio Community](https://www.visualstudio.com/vs/c
 which is the free version of Microsoft's integrated software development environment.
 
 Visual Studio has lots of optional parts, depending on what kind of programming you want
-to do. We will probably do some C# programming as a group, so install the C# language.
-You can select other things that interest you, if anything, or you can always add other
-components later.
+to do. The installer asks you select which "workloads" you want to install. Select
+"Universal Windows Platform Development" and ".NET Desktop Development".
 
 Installing Visual Studio Community also installs the GIT tools, which we'll be using
 to manage and share code.
+
 
 ## Create a GitHub account and join SWHS-PC
 
@@ -24,6 +24,7 @@ organization.
 
 Once you've received and accepted the invitation, you can move on to the next step,
 which is to clone the repository.
+
 
 ## Clone the repository
 
@@ -64,6 +65,7 @@ the URL with the one you copied from github):
 That's it! You've cloned the repo, and there should now be a Users folder under
 the current (SWHS-PC) folder.
 
+
 ## Create a topic branch
 
 The next few sections will walk you through creating a simple "Hello World" program
@@ -89,6 +91,7 @@ While we're at it, let's also create a directory for your code:
 
 Now let's create your first program!
 
+
 ## Create a "Hello World" program
 
 In PowerShell (or File Explorer), create a "HelloWorld" directory
@@ -97,7 +100,7 @@ under your user directory. For example,
     cd g:\GitHub\SWHS-PC\Users\YourName
     md HelloWorld
 
-Open Visual Studio and choose File -> New -> Project...
+Open Visual Studio and choose File / New / Project...
 
 A big, complicated dialog box appears. Fill it in as follows:
  * In the tree view at left, choose "Visual C#" / ".NET Core".
@@ -133,6 +136,7 @@ directory to the directory that contains HelloWorld.dll. To run your program, ty
 
 You've now created a working program. Read on to add your code to the GIT repository.
 
+
 ## Add and commit your changes
 
 The code for your new program now exists in your local working directory, but
@@ -158,11 +162,12 @@ your local repository.
 Alternatively, you can commit your changes directly from within Visual Studio.
 Click the Team Explorer tab and then click Changes.
 
+
 ## Push your changes
 
-Commit changes adds them to the current branch in your local repository. To get
-them up on the GitHub server, you need to "push" your changes. Type the following
-command in PowerShell:
+Committing added your changes to the current branch in the local repository. The
+next step is to "push" your changes up to the remote repository on GitHub. To do
+so, type the following command in PowerShell:
 
     git push
 
@@ -174,14 +179,32 @@ message like this:
 
         git push --set-upstream origin YourName/Make-user-dir
 
-All this scary-sounding message is saying is that you have to tell GIT where to
-push your changes to. And, helpfully, the error message tells you exactly the
-command you need to use. Just copy and past the command line from the error
-message and press ENTER.
-
-
+Copy and past the command line from the error message and press ENTER. You only
+need to do this once for a given branch. If you make (and commit) more changes
+then you can push them by simply typing "git push".
 
 
 ## Create a pull request
 
+Your changes are now in the remote repository in GitHub, but they're still only
+in your topic branch. To get the changes merged into the main branch, you need to
+create a pull request (PR).
+
+The pull request will also give others an opportunity to comment and give feedback
+on your change before it is merged. This is a great opportunity to catch errors, as
+well as learn ways to improve your code.
+
+To create a pull request, navigate to the [page for the repository on GitHub](https://github.com/SWHS-PC/Users).
+Near the top of the page, under the heading "Your recently pushed branches", you should see
+the name of your topic branch. Click the green "Compare & pull request" button to the right
+of your branch name.
+
+Change the name of your pull request if desired, add a comment if it's not self-explanatory,
+add reviewers, and click the green "Create pull request" button.
+
+There's an opportunity now for reviewers to comment on or request changes to your pull
+request. If no changes are needed, reviewers will approve the request and you can then
+merge the changes into the main branch. In the Conversation tab, there is a green button
+with a drop-down arrow that includes three options: "Create a merge commit", "Squash and merge",
+and "Rebase and merge." Choose the "Squash and merge" option.
 
