@@ -34,7 +34,7 @@ A window will open with a copyright notice followed by a prompt that looks somet
 
     PS C:\Users\YourName>
 
-The prompt is followed by a linking cursor where you can type commands. 
+The prompt is followed by a blinking cursor where you can type commands. 
 
 # Working with file and directory paths
 
@@ -60,7 +60,7 @@ advantage of two special names:
 Following are some examples of relative paths and their meanings, assuming the current
 directory is C:\Users\YourName.
  * ".\Documents" takes you to C:\Users\YourName\Documents.
- * ".\Documents\GitHub" takes you to C:\Users\YourName\Documents\GitHub.
+ * ".\Documents\History" takes you to C:\Users\YourName\Documents\History.
  * "..\Bob" takes you up one level to C:\Users and then down to C:\Users\Bob.
  * ".\Readme.txt" refers to the Readme.txt file in the current directory.
 
@@ -103,9 +103,9 @@ The '*' wildcard matches any sequence of characters, and the '?' wildcard matche
 one character. For example, the following command lists all items in the current
 directory whose names end in ".md":
 
-    PS G:\GitHub\SWHS-PC\Users> ls *.md
+    PS C:\GitHub\SWHS-PC\Users> ls *.md
 
-        Directory: G:\GitHub\SWHS-PC\Users
+        Directory: C:\GitHub\SWHS-PC\Users
 
     Mode                LastWriteTime         Length Name
     ----                -------------         ------ ----
