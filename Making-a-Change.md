@@ -26,10 +26,10 @@ main branch (if it isn't already), then make sure the main branch is up to date
 by pulling changes from the remote repo, and finally check out a new topic branch.
 Following are the commands:
 
-  cd g:\GitHub\SWHS-PC\Users
-  git checkout main
-  git pull
-  git checkout -b TopicBranchName
+    cd g:\GitHub\SWHS-PC\Users
+    git checkout main
+    git pull
+    git checkout -b TopicBranchName
 
 ## Make changes and commit them locally
 
