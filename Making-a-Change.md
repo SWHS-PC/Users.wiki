@@ -7,7 +7,7 @@ example of creating your first program. This page is intended mainly as a quick
 references, and doesn't repeat all the explanations in Getting Started.
 
 Short version:
-1. Create a topic branch.
+1. Create a topic branch (git branch -b NameOfTopicBranch).
 2. Make changes and commit them locally (git add and git commit)
 3. Push changes to the remote repository (git push).
 4. Repeat steps 2 and/or 3 until you have something that's ready to review.
