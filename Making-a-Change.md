@@ -26,12 +26,56 @@ main branch (if it isn't already), then make sure the main branch is up to date
 by pulling changes from the remote repo, and finally check out a new topic branch.
 Following are the commands:
 
-    cd g:\GitHub\SWHS-PC\Users
+    cd c:\GitHub\SWHS-PC\Users
     git checkout main
     git pull
     git checkout -b TopicBranchName
 
-## Make changes and commit them locally
+The *TopicBranchName* above is a placeholder for some unique name. To avoid
+name conflicts with other people's branches, include your user name as part of
+the branch name -- for example, BobJ/Add-HelloWorld-Program.
 
 
+## Make changes and commit them to the local repository
 
+This is the "inner loop" of your workflow. You can make a few changes, commit 
+them, make a few more changes, commit those, and so on as many times as you want.
+Each time you have changes to commit, type the following commands:
+
+    git add --all
+    git status
+    git commit --message "SomeDescriptiveComment"
+
+The "git status" is a good idea to make sure you're changing what you expect to
+change.
+
+Alternatively, if you're using Visual Studio, you can commit your changes from
+within Visual Studio.
+
+
+## Pushing changes to the remote repository
+
+You can push changes to the remote repository every time you commit, or every
+few times, or only when you want to share them (such as before creating a pull
+request). It's up to you. To push changes, simply type:
+
+    git push
+
+The first time you push from a new branch, this will give an error saying you
+need to specify the upstream branch. Simply copy the command line from the
+error message and press enter.
+
+
+## Create a pull request
+
+TODO
+
+
+## Make changes based on feedback
+
+TODO
+
+
+## Merge the pull request
+
+TODO
