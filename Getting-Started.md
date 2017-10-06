@@ -89,19 +89,13 @@ Now let's create your first program!
 
 ## Create a "Hello World" program
 
-In PowerShell (or File Explorer), create a "HelloWorld" directory
-under your user directory. For example,
-
-    cd c:\GitHub\SWHS-PC\Users\YourName
-    md HelloWorld
-
 Open Visual Studio and choose File / New / Project...
 
 A big, complicated dialog box appears. Fill it in as follows:
  * In the tree view at left, choose "Visual C#" / ".NET Core".
  * Select "Console App (.NET Core)" in the right-hand pane.
  * In the Name box, type "HelloWorld".
- * In the Location box, type the path of the HelloWorld folder you just created, or click Browse to browse to it. It should be something like "C:\GitHub\SWHS-PC\Users\YourName\HelloWorld\".
+ * In the Location box, type the path of your user folder, or click Browse to browse to it. It should be something like "C:\GitHub\SWHS-PC\Users\YourName\".
  * Make sure the "Create new Git repository" box is **not** checked.
 
 Once you've filled everything in, click OK to create the project.
@@ -121,7 +115,7 @@ The -r switch means "recurse", and this command lists all files with the ".dll" 
 the current directory and all subdirectories. There will be a HelloWorld.dll file in the
 following directory:
 
-    C:\GitHub\SWHS-PC\Users\YourName\HelloWorld\HelloWorld\bin\Debug\netcoreapp1.1
+    C:\GitHub\SWHS-PC\Users\YourName\HelloWorld\bin\Debug\netcoreapp1.1
 
 Double-click the directory path to select it, press CTRL+C to copy it the clipboard, then type
 **cd** followed by a space and paste the path by pressing CTRL+V. This will change the current
