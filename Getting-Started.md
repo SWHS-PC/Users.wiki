@@ -7,8 +7,8 @@ which is the free version of Microsoft's integrated software development environ
 
 Visual Studio has lots of optional parts, depending on what kind of programming you want
 to do. The installer asks you select which "workloads" you want to install. Select
-"Universal Windows Platform Development" and "Mobile App Development". You can add other
-options if you want, or you can always add them later.
+"Universal Windows Platform development" and "Mobile development with .NET". You can add other
+options if you want, or you can add them later.
 
 Installing Visual Studio Community also installs the GIT tools, which we'll be using
 to manage and share code.
