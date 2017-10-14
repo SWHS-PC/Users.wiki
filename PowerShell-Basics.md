@@ -73,7 +73,7 @@ folders associated with your account on the computer. For example, your "Documen
 the current directory using the "cd" command.
 
 Starting from your user profile directory, you can move to the Documents subfolder by
-typing "cd .\Documents" end pressing ENTER. From the Documents subfolder, you can go
+typing "cd .\Documents" and pressing ENTER. From the Documents subfolder, you can go
 to the profile root again (i.e., up one level) by typing "cd .." and pressing ENTER.
 Each type you enter a comment, you get a new PowerShell prompt showing the current
 directory, as shown below:
